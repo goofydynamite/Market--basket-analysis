@@ -1,0 +1,7 @@
+column,check,value
+InvoiceNo,orders after cleaning,18402.0
+InvoiceNo,median lines per order,15.0
+StockCode,distinct products,3659.0
+Description,codes with >1 description,205.0
+Quantity,median units per line,6.0
+Quantity,max units per line,80995.0

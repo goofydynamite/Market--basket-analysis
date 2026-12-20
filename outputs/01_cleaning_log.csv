@@ -1,0 +1,7 @@
+step,rows,invoices,products,rows_removed
+0. raw,541909,25900,3958,0
+1. remove cancelled orders,532621,22064,3947,9288
+2. drop null Description / CustomerID,397924,18536,3665,134697
+3. keep Quantity > 0 and UnitPrice > 0,397884,18532,3665,40
+4. remove non-product codes,396337,18402,3659,1547
+5. upper-case stock codes,396337,18402,3659,0
