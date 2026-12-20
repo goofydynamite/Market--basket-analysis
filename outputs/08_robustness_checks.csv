@@ -1,0 +1,4 @@
+check,top20_pairs_kept
+drop orders with 100+ products,18
+keep guest orders (null CustomerID),15
+Jan-Aug orders only,13
